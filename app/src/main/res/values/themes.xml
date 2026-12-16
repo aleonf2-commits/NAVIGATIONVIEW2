@@ -1,0 +1,9 @@
+<resources>
+
+    <style name="Base.Theme.Abvq" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your day theme here. -->
+    </style>
+
+    <style name="Theme.MiApp" parent="Base.Theme.Abvq" />
+
+</resources>

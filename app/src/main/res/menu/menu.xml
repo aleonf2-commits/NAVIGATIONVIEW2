@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/nav_clients"
+            android:icon="@drawable/ic_clients"
+            android:title="Clientes" />
+        <item
+            android:id="@+id/nav_inventory"
+            android:icon="@drawable/ic_inventory"
+            android:title="Productos" />
+        <item
+            android:id="@+id/nav_perfiles"
+            android:icon="@drawable/ic_perfiles"
+            android:title="Perfiles" />
+        <item
+            android:id="@+id/nav_noticias"
+            android:icon="@drawable/ic_noticias"
+            android:title="Noticias" />
+        <item
+            android:id="@+id/nav_revistas"
+            android:icon="@drawable/ic_revistas"
+            android:title="Revistas" />
+        <item
+            android:id="@+id/nav_videos"
+            android:icon="@drawable/ic_youtube"
+            android:title="Videos UTEQ" />
+        <item
+            android:id="@+id/nav_tiktok"
+            android:icon="@drawable/ic_tiktok"
+            android:title="Tiktok UTEQ" />
+    </group>
+</menu>
